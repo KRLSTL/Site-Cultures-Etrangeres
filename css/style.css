@@ -1,0 +1,120 @@
+body{
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+}
+header{
+    background-color: grey;
+    border: solid;
+}
+header h1{
+    text-align: center;
+    color: white;
+}
+nav{
+    border: solid;
+    border-width: 15px;
+    word-spacing: 35px;
+    background-color: black;
+    text-align: center;
+    font-weight: bold;
+}
+.b1:hover{
+    background-color: blue;
+    padding: 5px;
+    transition: 0.5s;
+    border-radius: 5px;
+}
+.b2:hover{
+    background-color: white;
+    color: black;
+    padding: 5px;
+    transition: 0.5s;
+    border-radius: 5px;
+}
+.b3:hover{
+    background-color: red;
+    padding: 5px;
+    transition: 0.5s;
+    border-radius: 5px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.paragraphe{
+    border: solid;
+    text-align: center;
+    background-color: beige;
+    margin: 20px;
+}
+.image{
+    justify-content: center;
+    display: flex;
+}
+.subImage{
+    border: solid;
+    border-radius: 10px;
+}
+.galleryText{
+    border: solid;
+    text-align: center;
+    background-color: beige;
+    margin: 20px;
+}
+.flagGallery{
+    background-color: beige;
+    border: solid;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+}
+.subGallery{
+    gap: 50px;
+    justify-content: center;
+    display: flex;
+}
+.subFlagText{
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+}
+.ytEmbed{
+    background-color: beige;
+    border: solid;
+    border-radius: 10px;
+    margin: 20px;
+    text-align: center;
+}
+.form{
+    border: solid;
+    text-align: center;
+    background-color: beige;
+    margin: 20px;
+    padding: 20px;
+}
+textarea{
+    width: 500px;
+    height: 200px;
+}
+@media(max-width: 720px){
+    .subGallery{
+        display: grid;
+    }
+    .subFlagText{
+        display: grid;
+        justify-content: center;
+        gap: 75px;
+    }
+    nav{
+        display: grid;
+        gap: 20px;
+        border: solid;
+        border-width: 15px;
+        word-spacing: 35px;
+        background-color: black;
+        text-align: center;
+        font-weight: bold;
+    }
+}
